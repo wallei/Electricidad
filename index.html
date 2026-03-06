@@ -193,5 +193,17 @@
             <p>En todo circuito serie la suma de las caidas de tension es igal a la tension de la fuente.</p>
         </div>
     </div>
+    
+    <p>Visitas: <span id="visitas">...</span></p>
+
+    <script>
+      // Reemplaza 'electricidad-wallei' por un nombre único para tu proyecto
+      fetch('https://api.countapi.xyz/hit/electricidad-wallei/visits')
+        .then(res => res.json())
+        .then(res => {
+            document.getElementById('visitas').innerText = res.value;
+        })
+        .catch(err => console.log("Error en el contador", err));
+    </script>
 </body>
 </html>
